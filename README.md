@@ -1,4 +1,4 @@
-# Laboratório de Força Bruta com Medusa — Kali Linux + Metasploitable2 + DVWA
+# Laboratório de Força Bruta com Medusa - Kali Linux + Metasploitable2 + DVWA
 
 > ⚠️ **Aviso:** Este é um projeto educacional realizado em ambiente controlado e isolado 
 > (rede host-only no VirtualBox), sem nenhum alvo real ou de produção. O objetivo é 
