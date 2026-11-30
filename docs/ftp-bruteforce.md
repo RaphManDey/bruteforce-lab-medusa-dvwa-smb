@@ -31,6 +31,7 @@ padrão conhecidas e tentativas exploratórias:
 
 ## Comando executado
 
+medusa -h <IP_METASPLOITABLE> -U user.txt -P pass.txt -M ftp -t 1
 
 Optei por `-t 1` (uma thread) nessa primeira execução para validar o funcionamento 
 da ferramenta e da wordlist antes de aumentar a paralelização.
