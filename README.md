@@ -61,7 +61,7 @@ simulando cenários reais de auditoria de segurança.
 
 ## Aprendizados
 
-Veja o arquivo [licoes-aprendidas.md](docs/licoes-aprendidas.md) para reflexões 
+Veja o arquivo [licoes-aprendidas.md](docs/4.licoes-aprendidas.md). para reflexões 
 detalhadas sobre o processo, dificuldades encontradas e comparações entre as 
 ferramentas utilizadas.
 
