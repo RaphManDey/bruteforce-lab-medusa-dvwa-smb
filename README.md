@@ -38,10 +38,10 @@ simulando cenários reais de auditoria de segurança.
 
 ```
 ├── docs/
-│   ├── ftp-bruteforce.md
-│   ├── dvwa-bruteforce.md
-│   ├── smb-bruteforce.md
-│   └── licoes-aprendidas.md
+│   ├── 1.ftp-bruteforce.md
+│   ├── 2.dvwa-bruteforce.md
+│   ├── 3.smb-bruteforce.md
+│   └── 4.licoes-aprendidas.md
 ├── wordlists/
 │   ├── user.txt
 │   ├── pass.txt
