@@ -47,8 +47,6 @@ simulando cenários reais de auditoria de segurança.
 │   ├── pass.txt
 │   ├── users.txt
 │   └── pass2.txt
-├── evidencias/
-│   └── (prints de cada etapa)
 └── README.md
 ```
 
